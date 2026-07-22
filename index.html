@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hope Foundation | Empowering Communities, Sustaining Futures</title>
+  <meta name="description" content="Hope Foundation is a non-profit NGO dedicated to expanding education, clean water access, environmental conservation, and emergency relief worldwide. Join our movement today.">
+  <meta name="keywords" content="NGO, Non-Profit, Charity, Donate, Volunteer, Clean Water, Education, Environment, Hope Foundation">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#hero" class="logo" id="brand-logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-hands-holding-child"></i>
+          </div>
+          <div class="logo-text">
+            <span class="brand-name">HOPE</span>
+            <span class="brand-tagline">Foundation</span>
+          </div>
+        </a>
+
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#mission" class="nav-link">Mission</a></li>
+            <li><a href="#programs" class="nav-link">Our Programs</a></li>
+            <li><a href="#volunteer" class="nav-link">Volunteer</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#testimonials" class="nav-link">Stories</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="btn btn-emerald open-donate-modal" id="header-donate-btn">
+            <i class="fa-solid fa-heart"></i> Donate Now
+          </button>
+          <button class="hamburger-btn" id="hamburger-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-overlay" id="mobile-overlay"></div>
+  <aside class="mobile-nav-drawer" id="mobile-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+        <div class="logo-text"><span class="brand-name">HOPE</span></div>
+      </div>
+      <button class="close-drawer-btn" id="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-link">About Us</a></li>
+      <li><a href="#mission" class="mobile-link">Our Mission</a></li>
+      <li><a href="#programs" class="mobile-link">Our Programs</a></li>
+      <li><a href="#volunteer" class="mobile-link">Volunteer</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#testimonials" class="mobile-link">Impact Stories</a></li>
+      <li><a href="#contact" class="mobile-link">Contact Us</a></li>
+    </ul>
+    <div style="margin-top: auto;">
+      <button class="btn btn-primary open-donate-modal" style="width: 100%;">
+        <i class="fa-solid fa-heart"></i> Donate Now
+      </button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-seedling"></i> Transforming 150,000+ Lives Daily
+          </div>
+          <h1 class="hero-title">Empowering Communities, <span>Sustaining Futures</span></h1>
+          <p class="hero-description">
+            Hope Foundation is dedicated to breaking cycles of poverty through accessible quality education, clean water initiatives, environmental stewardship, and swift emergency humanitarian relief.
+          </p>
+          <div class="hero-cta-group">
+            <button class="btn btn-emerald open-donate-modal" id="hero-donate-cta">
+              <i class="fa-solid fa-hand-holding-heart"></i> Donate Now
+            </button>
+            <a href="#programs" class="btn btn-outline-white">
+              <i class="fa-solid fa-compass"></i> Explore Our Work
+            </a>
+          </div>
+
+          <!-- Hero Impact Counter Ribbon -->
+          <div class="hero-stats-ribbon">
+            <div class="stat-item">
+              <div class="stat-number">$<span class="counter" data-target="3800000">0</span>+</div>
+              <div class="stat-label">Funds Raised</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number"><span class="counter" data-target="150000">0</span>+</div>
+              <div class="stat-label">Lives Impacted</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number"><span class="counter" data-target="48">0</span></div>
+              <div class="stat-label">Active Global Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number"><span class="counter" data-target="12500">0</span>+</div>
+              <div class="stat-label">Dedicated Volunteers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <img src="assets/images/hero.png" alt="Hope Foundation Volunteers" class="about-img-main">
+            <div class="about-floating-card">
+              <p class="quote-text">"Compassion in action builds lasting hope for generations."</p>
+              <p class="quote-author">— Dr. Elena Rostova, Founder</p>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="section-tag">
+              <i class="fa-solid fa-heart-pulse"></i> About Hope Foundation
+            </div>
+            <h2 class="section-title">Driven by Purpose, Guided by <span>Integrity</span></h2>
+            <p class="section-subtitle">
+              Established in 2012, Hope Foundation has grown into a global non-governmental movement. We believe that true change starts at the grassroots level—by empowering local leaders, building resilient infrastructure, and fostering sustainable self-sufficiency.
+            </p>
+
+            <div class="values-grid">
+              <div class="value-card">
+                <div class="value-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                <h3 class="value-title">100% Transparency</h3>
+                <p class="value-desc">Every dollar donated is audited and tracked directly to field programs.</p>
+              </div>
+
+              <div class="value-card">
+                <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+                <h3 class="value-title">Sustainability</h3>
+                <p class="value-desc">We build eco-conscious systems designed to thrive for decades.</p>
+              </div>
+
+              <div class="value-card">
+                <div class="value-icon"><i class="fa-solid fa-users"></i></div>
+                <h3 class="value-title">Community-Led</h3>
+                <p class="value-desc">Local leaders co-design and manage every single initiative.</p>
+              </div>
+
+              <div class="value-card">
+                <div class="value-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3 class="value-title">Rapid Response</h3>
+                <p class="value-desc">Immediate aid deployment during natural disasters & crisis situations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Mission Section -->
+    <section class="mission" id="mission">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">
+            <i class="fa-solid fa-bullseye"></i> Strategic Pillars
+          </div>
+          <h2 class="section-title">Our Core Mission Pillars</h2>
+          <p class="section-subtitle">
+            We focus our energy and resources where they can create the highest long-term leverage and transformation.
+          </p>
+        </div>
+
+        <div class="mission-pillars">
+          <div class="pillar-card">
+            <div class="pillar-number">01</div>
+            <h3 class="pillar-title">Inclusive & Quality Education</h3>
+            <p class="pillar-desc">
+              Providing modern solar-powered classrooms, digital devices, teacher training, and university scholarships to underprivileged youth across rural communities.
+            </p>
+            <div class="pillar-impact-tag">
+              <i class="fa-solid fa-graduation-cap"></i> 45,000+ Students Enrolled
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-number">02</div>
+            <h3 class="pillar-title">Clean Water & Sanitation</h3>
+            <p class="pillar-desc">
+              Constructing deep water wells, solar filtration plants, and hygiene facilities to eradicate waterborne diseases and reduce daily walking hours for women and children.
+            </p>
+            <div class="pillar-impact-tag">
+              <i class="fa-solid fa-droplet"></i> 320 Clean Water Wells Built
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-number">03</div>
+            <h3 class="pillar-title">Environmental Restoration</h3>
+            <p class="pillar-desc">
+              Leading reforestation projects, coastal cleanup campaigns, and renewable energy adoption in vulnerable ecosystems to fight climate change.
+            </p>
+            <div class="pillar-impact-tag">
+              <i class="fa-solid fa-tree"></i> 1.2M Trees Planted
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Programs Section -->
+    <section class="programs" id="programs">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">
+            <i class="fa-solid fa-hand-holding-hand"></i> Active Initiatives
+          </div>
+          <h2 class="section-title">Explore Our Impact Programs</h2>
+          <p class="section-subtitle">
+            Choose a cause you care about and directly fund tangible, measurable field activities today.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-tabs" id="program-filters">
+          <button class="tab-btn active" data-category="all">All Programs</button>
+          <button class="tab-btn" data-category="education">Education</button>
+          <button class="tab-btn" data-category="water">Clean Water</button>
+          <button class="tab-btn" data-category="environment">Environment</button>
+          <button class="tab-btn" data-category="relief">Emergency Relief</button>
+          <button class="tab-btn" data-category="health">Healthcare</button>
+        </div>
+
+        <!-- Programs Grid -->
+        <div class="programs-grid" id="programs-container">
+
+          <!-- Program Item 1 -->
+          <article class="program-card" data-category="education">
+            <div class="program-img-wrapper">
+              <img src="assets/images/education.png" alt="Digital Classroom Project" class="program-img">
+              <span class="program-badge">Education</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Solar Digital Classrooms</h3>
+              <p class="program-desc">Equipping 50 rural schools with solar energy, laptops, high-speed internet, and digital literacy curricula.</p>
+              
+              <div class="program-progress-container">
+                <div class="progress-info">
+                  <span class="raised-text">$85,400 Raised</span>
+                  <span class="goal-text">Goal: $100,000</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="program-footer">
+                <button class="btn btn-emerald open-donate-modal" data-program="Solar Digital Classrooms">
+                  <i class="fa-solid fa-heart"></i> Support Project
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Item 2 -->
+          <article class="program-card" data-category="water">
+            <div class="program-img-wrapper">
+              <img src="assets/images/water.png" alt="Clean Water Well Initiative" class="program-img">
+              <span class="program-badge">Clean Water</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Clean Springs Village Wells</h3>
+              <p class="program-desc">Drilling sustainable deep water wells and installing filtration systems in 30 remote drought-affected villages.</p>
+              
+              <div class="program-progress-container">
+                <div class="progress-info">
+                  <span class="raised-text">$124,000 Raised</span>
+                  <span class="goal-text">Goal: $150,000</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 82%;"></div>
+                </div>
+              </div>
+
+              <div class="program-footer">
+                <button class="btn btn-emerald open-donate-modal" data-program="Clean Springs Village Wells">
+                  <i class="fa-solid fa-heart"></i> Support Project
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Item 3 -->
+          <article class="program-card" data-category="environment">
+            <div class="program-img-wrapper">
+              <img src="assets/images/eco.png" alt="Forest Reforestation Drive" class="program-img">
+              <span class="program-badge">Environment</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Green Future Reforestation</h3>
+              <p class="program-desc">Planting 500,000 native trees to restore degraded watersheds and protect endangered wildlife habitats.</p>
+              
+              <div class="program-progress-container">
+                <div class="progress-info">
+                  <span class="raised-text">$48,200 Raised</span>
+                  <span class="goal-text">Goal: $60,000</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="program-footer">
+                <button class="btn btn-emerald open-donate-modal" data-program="Green Future Reforestation">
+                  <i class="fa-solid fa-heart"></i> Support Project
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Item 4 -->
+          <article class="program-card" data-category="relief">
+            <div class="program-img-wrapper">
+              <img src="assets/images/relief.png" alt="Emergency Relief Aid" class="program-img">
+              <span class="program-badge">Emergency Relief</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Crisis Rapid Response</h3>
+              <p class="program-desc">Delivering immediate food parcels, clean drinking water, hygiene kits, and emergency shelter after natural disasters.</p>
+              
+              <div class="program-progress-container">
+                <div class="progress-info">
+                  <span class="raised-text">$195,000 Raised</span>
+                  <span class="goal-text">Goal: $200,000</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 975%;"></div>
+                </div>
+              </div>
+
+              <div class="program-footer">
+                <button class="btn btn-emerald open-donate-modal" data-program="Crisis Rapid Response">
+                  <i class="fa-solid fa-heart"></i> Support Project
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program Item 5 -->
+          <article class="program-card" data-category="health">
+            <div class="program-img-wrapper">
+              <img src="assets/images/clinic.png" alt="Mobile Health Clinic" class="program-img">
+              <span class="program-badge">Healthcare</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Mobile Rural Clinics</h3>
+              <p class="program-desc">Deploying equipped medical vans and doctors to provide free checkups, maternal care, and vaccines to isolated communities.</p>
+              
+              <div class="program-progress-container">
+                <div class="progress-info">
+                  <span class="raised-text">$68,900 Raised</span>
+                  <span class="goal-text">Goal: $80,000</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 86%;"></div>
+                </div>
+              </div>
+
+              <div class="program-footer">
+                <button class="btn btn-emerald open-donate-modal" data-program="Mobile Rural Clinics">
+                  <i class="fa-solid fa-heart"></i> Support Project
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section class="volunteer" id="volunteer">
+      <div class="container">
+        <div class="volunteer-grid">
+          <div class="volunteer-content">
+            <div class="section-tag">
+              <i class="fa-solid fa-user-plus"></i> Become A Changemaker
+            </div>
+            <h2 class="section-title">Join Our Global Volunteer Network</h2>
+            <p>
+              Your skills, time, and enthusiasm can transform lives. Whether you wish to contribute remotely or join field missions on the frontlines, we have a place for you.
+            </p>
+
+            <div class="volunteer-benefits">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
+                <div class="benefit-text">
+                  <h4>Gain Real Field Experience</h4>
+                  <p>Work alongside experienced humanitarian professionals and community leaders.</p>
+                </div>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
+                <div class="benefit-text">
+                  <h4>Flexible Roles & Commitment</h4>
+                  <p>Choose between remote digital tasks, local event organization, or international deployments.</p>
+                </div>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-check"></i></div>
+                <div class="benefit-text">
+                  <h4>Official Certification & Recognition</h4>
+                  <p>Receive formal volunteer accreditation and leadership references.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Volunteer Form -->
+          <div class="volunteer-card-form">
+            <h3>Apply As A Volunteer</h3>
+            <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 20px;">
+              Fill out your details and our team will get in touch within 48 hours.
+            </p>
+
+            <form id="volunteer-form">
+              <div class="form-group">
+                <label for="vol-name" class="form-label">Full Name *</label>
+                <input type="text" id="vol-name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+              </div>
+
+              <div class="form-group">
+                <label for="vol-email" class="form-label">Email Address *</label>
+                <input type="email" id="vol-email" class="form-input" placeholder="sarah@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="vol-role" class="form-label">Preferred Interest Area</label>
+                <select id="vol-role" class="form-select">
+                  <option value="education">Education & Youth Mentorship</option>
+                  <option value="fieldwork">Clean Water & Field Construction</option>
+                  <option value="environment">Tree Planting & Eco Projects</option>
+                  <option value="tech">Tech, Design & Social Media</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i> Submit Application
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">
+            <i class="fa-solid fa-camera"></i> Field Moments
+          </div>
+          <h2 class="section-title">Our Visual Gallery</h2>
+          <p class="section-subtitle">
+            Moments of joy, effort, and transformation captured across our global field projects.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-src="assets/images/hero.png">
+            <img src="assets/images/hero.png" alt="Community Gathering">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Community</span>
+              <h4 class="gallery-title">Village Leadership Meet</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-src="assets/images/education.png">
+            <img src="assets/images/education.png" alt="Digital Classroom">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Education</span>
+              <h4 class="gallery-title">Solar Tech Classroom</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-src="assets/images/water.png">
+            <img src="assets/images/water.png" alt="Water Well Opening">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Clean Water</span>
+              <h4 class="gallery-title">Fresh Water Pump Launch</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-src="assets/images/eco.png">
+            <img src="assets/images/eco.png" alt="Reforestation Drive">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Environment</span>
+              <h4 class="gallery-title">Tree Planting Campaign</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-src="assets/images/relief.png">
+            <img src="assets/images/relief.png" alt="Emergency Relief Aid">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Emergency Relief</span>
+              <h4 class="gallery-title">Disaster Relief Distribution</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-src="assets/images/clinic.png">
+            <img src="assets/images/clinic.png" alt="Mobile Health Checkup">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Healthcare</span>
+              <h4 class="gallery-title">Rural Mobile Clinic</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">
+            <i class="fa-solid fa-quote-left"></i> Voices of Hope
+          </div>
+          <h2 class="section-title">Stories From The Ground</h2>
+          <p class="section-subtitle">
+            Read how your support changes real lives everyday.
+          </p>
+        </div>
+
+        <div class="testimonial-carousel">
+          <div class="testimonial-slide active">
+            <p class="testimonial-quote">
+              "Before Hope Foundation built the solar water well in our village, my daughters walked 4 miles every morning for water. Now they attend school full-time and thrive in science class!"
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Amara Okafor" class="author-avatar">
+              <div class="author-info">
+                <h4>Amara Okafor</h4>
+                <p>Community Leader, Clean Springs Project</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">
+              "As a donor, seeing full financial auditing alongside real-time project progress updates gives me complete confidence. Hope Foundation sets a gold standard for non-profits."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="David Sterling" class="author-avatar">
+              <div class="author-info">
+                <h4>David Sterling</h4>
+                <p>Monthly Benefactor</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">
+              "Volunteering with the solar classroom program opened my eyes to the incredible talent in remote communities. It has been the most fulfilling experience of my career."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" alt="Elena Martinez" class="author-avatar">
+              <div class="author-info">
+                <h4>Elena Martinez</h4>
+                <p>Education Volunteer Specialist</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="text-center">
+          <div class="section-tag">
+            <i class="fa-solid fa-envelope"></i> Get In Touch
+          </div>
+          <h2 class="section-title">We’d Love To Hear From You</h2>
+          <p class="section-subtitle">
+            Have questions about donations, partnership opportunities, or volunteering? Reach out to our global team.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-cards">
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-details">
+                <h4>Global Headquarters</h4>
+                <p>742 Hope Way, Suite 400, San Francisco, CA 94107</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-details">
+                <h4>Phone & WhatsApp</h4>
+                <p>+1 (800) 555-HOPE / +1 (415) 890-4321</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-paper-plane"></i></div>
+              <div class="info-details">
+                <h4>Email Support</h4>
+                <p>contact@hopefoundation.org / support@hopefoundation.org</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name *</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Your Email *</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="Partnership inquiry / Question">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message *</label>
+                <textarea id="contact-message" class="form-textarea" rows="4" placeholder="How can we assist you?" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-emerald" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+            <div class="logo-text" style="color: var(--white);"><span class="brand-name" style="color: var(--white);">HOPE</span></div>
+          </div>
+          <p>Building a world where every individual has access to clean water, quality education, and a healthy sustainable environment.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#mission">Our Mission</a></li>
+            <li><a href="#programs">Active Programs</a></li>
+            <li><a href="#volunteer">Volunteer With Us</a></li>
+            <li><a href="#gallery">Visual Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Legal & Audits</h4>
+          <ul class="footer-links">
+            <li><a href="#">Annual Reports (2025)</a></li>
+            <li><a href="#">Financial Transparency</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Newsletter</h4>
+          <p style="font-size: 0.85rem; color: var(--slate-400); margin-bottom: 12px;">Stay updated on our field stories and progress.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-emerald" style="padding: 12px 18px;"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hope Foundation. All rights reserved. Registered 501(c)(3) Non-Profit Organization.</p>
+        <p>Made with <i class="fa-solid fa-heart" style="color: var(--accent-rose);"></i> for humanity</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Donate Modal -->
+  <div class="modal-overlay" id="donate-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="close-donate-modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="text-center" style="margin-bottom: 24px;">
+        <div class="logo-icon" style="margin: 0 auto 12px;"><i class="fa-solid fa-heart"></i></div>
+        <h3 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700;">Make A Difference Today</h3>
+        <p style="font-size: 0.9rem; color: var(--slate-600);">Target Program: <strong id="modal-program-name">General Hope Fund</strong></p>
+      </div>
+
+      <div class="donation-type-toggle">
+        <button class="toggle-btn active" data-type="one-time">One-Time Gift</button>
+        <button class="toggle-btn" data-type="monthly">Give Monthly ❤️</button>
+      </div>
+
+      <label class="form-label">Select Amount (USD)</label>
+      <div class="amount-grid">
+        <button class="amount-btn" data-amount="25">$25</button>
+        <button class="amount-btn active" data-amount="50">$50</button>
+        <button class="amount-btn" data-amount="100">$100</button>
+        <button class="amount-btn" data-amount="250">$250</button>
+      </div>
+
+      <div class="form-group">
+        <label for="custom-amount" class="form-label">Or Custom Amount</label>
+        <input type="number" id="custom-amount" class="form-input" placeholder="e.g. 75">
+      </div>
+
+      <!-- Real-time Impact Breakdown -->
+      <div class="impact-calc-box">
+        <i class="fa-solid fa-faucet-drip"></i>
+        <div>
+          <strong id="impact-headline">Clean Water For 5 Families</strong>
+          <p id="impact-detail" style="font-size: 0.85rem; margin-top: 2px;">Your $50 donation provides clean water and sanitation kits for a month.</p>
+        </div>
+      </div>
+
+      <button class="btn btn-emerald" id="process-donation-btn" style="width: 100%; font-size: 1.1rem;">
+        <i class="fa-solid fa-lock"></i> Complete $50 Donation
+      </button>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-overlay" id="lightbox-modal">
+    <div class="modal-content" style="max-width: 800px; padding: 12px; background: transparent; box-shadow: none;">
+      <button class="modal-close-btn" id="close-lightbox" style="color: var(--white); top: -35px; right: 0;"><i class="fa-solid fa-xmark"></i></button>
+      <img src="" id="lightbox-img" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-xl);" alt="Enlarged view">
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
